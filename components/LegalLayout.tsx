@@ -35,9 +35,7 @@ export default function LegalLayout({
       <style dangerouslySetInnerHTML={{
         __html: `
         .glass-nav {
-            background: rgba(255, 255, 255, 0.75);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            background: #ffffff;
             border-bottom: 1px solid rgba(15, 52, 96, 0.08);
         }
         .hero-gradient {
